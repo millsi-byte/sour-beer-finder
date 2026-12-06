@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:18:53.710Z",
+  "generated_at": "2026-12-06T08:56:19.506Z",
   "areas": [
     {
       "label": "Orlando, FL",
@@ -152,7 +152,7 @@
     "8aa90b99-32fa-4727-b14a-324db6f758f6": {
       "name": "Swan Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:22.353Z",
+      "fetched_at": "2026-12-06T09:19:32.630Z",
       "beer_count": 40,
       "sours": [
         {
@@ -172,7 +172,7 @@
     "ee71a877-46d6-45a9-9e2d-6291f4609de6": {
       "name": "Crooked Thumb Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:37:21.877Z",
+      "fetched_at": "2026-12-06T09:12:01.923Z",
       "beer_count": 23,
       "sours": [
         {
@@ -196,21 +196,21 @@
     "2d3c288c-ecb1-47fc-bca3-c277c7728944": {
       "name": "Veterans United Craft Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:38:55.443Z",
+      "fetched_at": "2026-12-06T09:11:00.770Z",
       "beer_count": 41,
       "sours": []
     },
     "8a7ac609-cceb-47f1-8221-8ac257e3caa1": {
       "name": "Seven Bridges Grille and Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:37:48.774Z",
+      "fetched_at": "2026-12-06T09:07:51.139Z",
       "beer_count": 0,
       "sours": []
     },
     "823d7543-75ef-4ce6-b3f3-6108eea702f8": {
       "name": "Bold City Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:32:03.417Z",
+      "fetched_at": "2026-12-06T08:57:00.088Z",
       "beer_count": 16,
       "sours": [
         {
@@ -222,7 +222,7 @@
     "c6d5739a-7f19-404c-a561-009c384535d5": {
       "name": "Millennial Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:31:06.888Z",
+      "fetched_at": "2026-12-06T08:58:24.731Z",
       "beer_count": 0,
       "sours": []
     },
@@ -245,7 +245,7 @@
     "597c06aa-6c9f-4652-a0b0-7db11364374f": {
       "name": "Munkle Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:43:46.469Z",
+      "fetched_at": "2026-12-06T09:14:33.165Z",
       "beer_count": 23,
       "sours": [
         {
@@ -257,7 +257,7 @@
     "c20499a8-0cd9-4fc4-878d-78067362cafb": {
       "name": "Snafu Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:38:38.217Z",
+      "fetched_at": "2026-12-06T09:07:13.782Z",
       "beer_count": 31,
       "sours": [
         {
@@ -313,14 +313,14 @@
     "ed040add-786c-4758-b42a-1ab876837de7": {
       "name": "Gulf Coast Brewery LLC",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:33:04.801Z",
+      "fetched_at": "2026-12-06T09:21:33.270Z",
       "beer_count": 0,
       "sours": []
     },
     "7499d5f1-3dee-4207-a073-aea0d069ea6b": {
       "name": "Buttonwoods Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:32:43.906Z",
+      "fetched_at": "2026-12-06T09:09:25.709Z",
       "beer_count": 48,
       "sours": [
         {
@@ -336,7 +336,7 @@
     "62e08b27-ce3d-49a3-b579-70819bb13baf": {
       "name": "Tilted Barn Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:32.638Z",
+      "fetched_at": "2026-12-06T09:08:42.377Z",
       "beer_count": 24,
       "sours": [
         {
@@ -355,21 +355,21 @@
     "f6a4ecaa-2045-43ed-8563-9d4bf0af345f": {
       "name": "The Outlaw Brewing Company",
       "source": "taplist",
-      "fetched_at": "2026-12-05T21:25:45.334Z",
+      "fetched_at": "2026-12-06T09:09:27.937Z",
       "beer_count": 0,
       "sours": []
     },
     "c6211a84-875e-491b-8ba3-051fd0f6e0ea": {
       "name": "Elm City Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:45:04.964Z",
+      "fetched_at": "2026-12-06T09:10:31.250Z",
       "beer_count": 14,
       "sours": []
     },
     "7818c5b5-3446-4c29-80ac-e0e51cc5bccc": {
       "name": "Kettlehead Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:29:43.813Z",
+      "fetched_at": "2026-12-06T09:12:55.204Z",
       "beer_count": 36,
       "sours": [
         {
@@ -385,14 +385,14 @@
     "9fb357eb-965e-4920-81d0-256910248fc0": {
       "name": "Broad Brook Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:46:06.958Z",
+      "fetched_at": "2026-12-06T09:02:47.857Z",
       "beer_count": 0,
       "sours": []
     },
     "094745e6-3b1e-4549-a2db-76bf222e4561": {
       "name": "Tox Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:53.272Z",
+      "fetched_at": "2026-12-06T09:15:43.719Z",
       "beer_count": 47,
       "sours": [
         {
@@ -408,15 +408,15 @@
     "6ea2ecc3-d933-4c8d-852c-f20db3b19976": {
       "name": "Barreled Souls Brewing Company LLC",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:46:57.301Z",
+      "fetched_at": "2026-12-06T09:20:39.889Z",
       "beer_count": 0,
       "sours": []
     },
     "40e3e16f-ba2e-4403-8cbd-b7fe50863cb5": {
       "name": "Grimm Artisanal Ales",
       "source": "beermenus",
-      "fetched_at": "2026-12-05T21:42:21.279Z",
-      "beer_count": 27,
+      "fetched_at": "2026-12-06T09:05:43.237Z",
+      "beer_count": 31,
       "sours": [
         {
           "name": "Grimm Color Field",
@@ -455,7 +455,7 @@
     "c51a1926-490d-4558-a569-7664be014334": {
       "name": "New Jersey Beer Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:25:06.057Z",
+      "fetched_at": "2026-12-06T09:15:58.578Z",
       "beer_count": 24,
       "sours": [
         {
@@ -467,14 +467,14 @@
     "e69d7c0d-f29a-4668-9419-f74ffc9e19cf": {
       "name": "District 96 Beer Factory",
       "source": "beermenus",
-      "fetched_at": "2026-12-05T21:42:56.757Z",
+      "fetched_at": "2026-12-06T08:57:44.478Z",
       "beer_count": 6,
       "sours": []
     },
     "1337fe4b-0f7d-411f-9d19-05eba5370567": {
       "name": "Secatogue Brewing Co.",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:36:53.339Z",
+      "fetched_at": "2026-12-06T09:11:14.220Z",
       "beer_count": 0,
       "sours": []
     },
@@ -488,7 +488,7 @@
     "2c946155-4263-420c-8b11-eca20cdf51ff": {
       "name": "Newburgh Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:42:19.103Z",
+      "fetched_at": "2026-12-06T09:16:57.956Z",
       "beer_count": 22,
       "sours": [
         {
@@ -500,7 +500,7 @@
     "0c45746b-fe2f-4171-b1e7-181027857e22": {
       "name": "Two Roads Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:32:41.987Z",
+      "fetched_at": "2026-12-06T09:10:29.916Z",
       "beer_count": 27,
       "sours": [
         {
@@ -516,7 +516,7 @@
     "525c36b6-823a-4a5a-b25c-054748e6e6a4": {
       "name": "Stable 12 Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:42:54.636Z",
+      "fetched_at": "2026-12-06T09:08:20.277Z",
       "beer_count": 18,
       "sours": [
         {
@@ -532,14 +532,14 @@
     "d45b5005-7682-44a6-b852-a5be43daa838": {
       "name": "Elk River Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:41:02.465Z",
+      "fetched_at": "2026-12-06T09:09:01.703Z",
       "beer_count": 16,
       "sours": []
     },
     "a96df2d5-fc8d-4043-8a30-5c3f29ac3903": {
       "name": "Double Groove Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:38:57.804Z",
+      "fetched_at": "2026-12-06T09:05:40.950Z",
       "beer_count": 14,
       "sours": [
         {
@@ -575,7 +575,7 @@
     "c8e69ab9-60b6-44b9-8188-cf3d719b8d82": {
       "name": "Off Color Brewing",
       "source": "beermenus",
-      "fetched_at": "2026-12-05T21:46:28.470Z",
+      "fetched_at": "2026-12-06T09:19:20.714Z",
       "beer_count": 39,
       "sours": [
         {
@@ -615,14 +615,14 @@
     "524c21c1-3dc5-4e41-9e97-5ff34578e071": {
       "name": "Smylie Brothers Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:34:32.593Z",
+      "fetched_at": "2026-12-06T09:21:45.940Z",
       "beer_count": 0,
       "sours": []
     },
     "2cb07047-36be-45c7-aae3-97c10afa36c4": {
       "name": "Half Day Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:42:30.418Z",
+      "fetched_at": "2026-12-06T09:17:49.145Z",
       "beer_count": 166,
       "sours": [
         {
@@ -642,7 +642,7 @@
     "5e7a1229-c739-4d88-8b72-b4b9fcb98ba0": {
       "name": "Riverlands Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:43:36.516Z",
+      "fetched_at": "2026-12-06T09:07:37.946Z",
       "beer_count": 31,
       "sours": [
         {
@@ -658,14 +658,14 @@
     "60010f13-de44-4ff3-8f16-9b1feac5a9b8": {
       "name": "Side Lot Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:22:40.217Z",
+      "fetched_at": "2026-12-06T09:10:56.019Z",
       "beer_count": 17,
       "sours": []
     },
     "c0c4af99-eb53-4114-b976-de76d111596f": {
       "name": "Burn'Em Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:20:05.836Z",
+      "fetched_at": "2026-12-06T08:57:20.327Z",
       "beer_count": 32,
       "sours": [
         {
@@ -677,7 +677,7 @@
     "5c8d8884-ab03-4de2-9370-2cd781eb7b07": {
       "name": "Three Blondes Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:24:09.988Z",
+      "fetched_at": "2026-12-06T09:08:45.229Z",
       "beer_count": 19,
       "sours": [
         {
@@ -689,21 +689,21 @@
     "5f82df6e-52a9-4143-8ea5-93294d43d645": {
       "name": "Dead Bird Brewing Company",
       "source": "taplist",
-      "fetched_at": "2026-12-05T21:42:20.897Z",
+      "fetched_at": "2026-12-06T08:57:18.172Z",
       "beer_count": 0,
       "sours": []
     },
     "1f0405ff-3d96-47e7-90ee-a1bc5764149b": {
       "name": "Our Mutual Friend Brewing",
       "source": "taplist",
-      "fetched_at": "2026-12-05T21:36:15.481Z",
+      "fetched_at": "2026-12-06T09:06:46.156Z",
       "beer_count": 0,
       "sours": []
     },
     "c7fb56c0-daf1-42d7-a6dd-5b75953838c9": {
       "name": "Renegade Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:35:49.207Z",
+      "fetched_at": "2026-12-06T08:56:47.141Z",
       "beer_count": 81,
       "sours": [
         {
@@ -751,7 +751,7 @@
     "3881ce7f-1556-4ef0-aef7-ed55283678d8": {
       "name": "Renegade Brewing Company - Production",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:22:33.271Z",
+      "fetched_at": "2026-12-06T09:02:49.810Z",
       "beer_count": 81,
       "sours": [
         {
@@ -799,7 +799,7 @@
     "e8cf3258-6464-4de0-8769-40027573fc5f": {
       "name": "DeSteeg Brewing Co/Blind Faith Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:42:31.407Z",
+      "fetched_at": "2026-12-06T09:05:42.982Z",
       "beer_count": 0,
       "sours": []
     },
@@ -818,8 +818,8 @@
     "eb3bca03-12e0-49b2-ae4f-42616521289c": {
       "name": "Launch Pad Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:20:13.878Z",
-      "beer_count": 36,
+      "fetched_at": "2026-12-06T09:17:45.030Z",
+      "beer_count": 37,
       "sours": [
         {
           "name": "Splashdown Peach",
@@ -834,14 +834,14 @@
     "82a77cad-f8b2-42ed-9427-ba12789ff73f": {
       "name": "Bent Barley Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:19:43.074Z",
+      "fetched_at": "2026-12-06T09:03:18.617Z",
       "beer_count": 0,
       "sours": []
     },
     "91673432-855c-469a-a703-18f8451b6365": {
       "name": "Two22 Brew",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:37:30.904Z",
+      "fetched_at": "2026-12-06T09:04:16.297Z",
       "beer_count": 34,
       "sours": [
         {
@@ -857,35 +857,35 @@
     "4ffda196-dd59-44a5-9eeb-5f7fd4b58f5a": {
       "name": "105 West Brewing Co",
       "source": "taplist",
-      "fetched_at": "2026-12-05T21:37:35.086Z",
+      "fetched_at": "2026-12-06T09:19:01.031Z",
       "beer_count": 0,
       "sours": []
     },
     "ecde2a37-e88b-4637-933e-ebd02cbff2b8": {
       "name": "Paradox Beer Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:44:38.647Z",
+      "fetched_at": "2026-12-06T08:59:13.905Z",
       "beer_count": 0,
       "sours": []
     },
     "9e3d79b0-5411-425d-9ead-e86abeb58c98": {
       "name": "Draught House Pub and Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:32:19.568Z",
-      "beer_count": 46,
+      "fetched_at": "2026-12-06T09:19:34.027Z",
+      "beer_count": 43,
       "sours": []
     },
     "7fa5779e-88df-42ab-895b-412b635498ae": {
       "name": "Acopon Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:38:11.733Z",
+      "fetched_at": "2026-12-06T09:17:21.598Z",
       "beer_count": 11,
       "sours": []
     },
     "25dd3b18-3204-4539-b58b-95478fbcb531": {
       "name": "Dorcol Distilling and Brewing CO",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:07.809Z",
+      "fetched_at": "2026-12-06T09:13:21.163Z",
       "beer_count": 0,
       "sours": []
     },
@@ -899,14 +899,14 @@
     "8d5259ff-4a8e-486f-8d9a-371b4f2ce224": {
       "name": "Gordon Street Tavern",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:35:46.721Z",
-      "beer_count": 29,
+      "fetched_at": "2026-12-06T09:19:02.558Z",
+      "beer_count": 26,
       "sours": []
     },
     "d9e12659-831c-433a-9229-23f71e25c592": {
       "name": "Pegasus City Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:20:08.601Z",
+      "fetched_at": "2026-12-06T09:12:03.925Z",
       "beer_count": 57,
       "sours": [
         {
@@ -918,7 +918,7 @@
     "97ae87b9-74f3-40c8-8773-967c92450fa5": {
       "name": "True Vine Brewing Company",
       "source": "digitalpour",
-      "fetched_at": "2026-12-05T21:20:42.469Z",
+      "fetched_at": "2026-12-06T09:11:01.517Z",
       "beer_count": 0,
       "sours": []
     },
@@ -939,7 +939,7 @@
     "03411879-9d3e-4e2b-82a5-d5d01935074f": {
       "name": "Arrow Lodge Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:31:35.502Z",
+      "fetched_at": "2026-12-06T09:03:22.210Z",
       "beer_count": 34,
       "sours": [
         {
@@ -959,7 +959,7 @@
     "3055793c-9330-4fe1-958b-fef6d2a0e057": {
       "name": "8one8 Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:38:59.757Z",
+      "fetched_at": "2026-12-06T09:15:38.947Z",
       "beer_count": 36,
       "sours": [
         {
@@ -971,7 +971,7 @@
     "4f9d7195-bc11-44ce-bf57-e95f243a7675": {
       "name": "Brewheim Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:41:27.731Z",
+      "fetched_at": "2026-12-06T09:18:48.026Z",
       "beer_count": 16,
       "sours": [
         {
@@ -983,14 +983,14 @@
     "c75293cb-e18c-4c7f-ac21-a08418766428": {
       "name": "Hand-Brewed Beer",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:46:30.527Z",
+      "fetched_at": "2026-12-06T09:19:19.327Z",
       "beer_count": 32,
       "sours": []
     },
     "b342f329-7cd5-494f-9c46-7298cdb63b0e": {
       "name": "Bottle Logic Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:22:35.788Z",
+      "fetched_at": "2026-12-06T09:17:47.110Z",
       "beer_count": 29,
       "sours": [
         {
@@ -1022,7 +1022,7 @@
     "55c1eb54-704c-4d7b-a4d7-7fa9804cc3bc": {
       "name": "LAB Brewing Co / Twisted Oak Tavern",
       "source": "untappd",
-      "fetched_at": "2026-12-05T18:24:10.224Z",
+      "fetched_at": "2026-12-06T09:09:30.173Z",
       "beer_count": 20,
       "sours": [
         {
@@ -1034,35 +1034,35 @@
     "05d9957f-92a7-4616-baeb-9f85fa170f22": {
       "name": "Bear Roots Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:21:41.548Z",
+      "fetched_at": "2026-12-06T09:21:07.648Z",
       "beer_count": 0,
       "sours": []
     },
     "be80fa99-6add-4bbd-87f8-650047882214": {
       "name": "Breakwater Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:25:43.641Z",
-      "beer_count": 15,
+      "fetched_at": "2026-12-06T09:16:59.453Z",
+      "beer_count": 14,
       "sours": []
     },
     "174e828f-10aa-43b9-ba31-3c3f45001288": {
       "name": "Artifex Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:36:13.661Z",
+      "fetched_at": "2026-12-06T09:14:35.306Z",
       "beer_count": 17,
       "sours": []
     },
     "97ca045f-aa1a-429e-bd93-7461954b20fc": {
       "name": "Barebottle Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:20:35.572Z",
+      "fetched_at": "2026-12-06T09:07:00.873Z",
       "beer_count": 0,
       "sours": []
     },
     "d57fb73d-3582-4f8d-8b86-8daea30c36f2": {
       "name": "Oakland United Beerworks",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:33:18.110Z",
+      "fetched_at": "2026-12-06T09:00:11.003Z",
       "beer_count": 34,
       "sours": [
         {
@@ -1074,70 +1074,70 @@
     "79a8cdd5-d995-4575-ba5f-6253077bb4ba": {
       "name": "Half Moon Bay Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:57.833Z",
+      "fetched_at": "2026-12-06T09:00:17.672Z",
       "beer_count": 12,
       "sours": []
     },
     "82b4a5a5-31a0-4e82-8f9d-1b8e6e4d39de": {
       "name": "Devil's Canyon Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:34:19.914Z",
+      "fetched_at": "2026-12-06T09:08:47.325Z",
       "beer_count": 17,
       "sours": []
     },
     "e1253c80-0543-4024-bb35-3092589244d7": {
       "name": "Highway 1 Brewing Company",
       "source": "taplist",
-      "fetched_at": "2026-12-05T21:42:56.313Z",
+      "fetched_at": "2026-12-06T08:57:23.351Z",
       "beer_count": 0,
       "sours": []
     },
     "0712721c-20c3-4ac4-88d5-8a5b4b56e527": {
       "name": "Taplands Brewery",
       "source": "digitalpour",
-      "fetched_at": "2026-12-05T21:37:29.068Z",
+      "fetched_at": "2026-12-06T09:15:40.883Z",
       "beer_count": 0,
       "sours": []
     },
     "62418a35-3a11-48f5-8b17-69f7cf65de0e": {
       "name": "Cooperage Brewing Co.",
       "source": "taplist",
-      "fetched_at": "2026-12-05T21:36:18.870Z",
+      "fetched_at": "2026-12-06T09:09:51.061Z",
       "beer_count": 0,
       "sours": []
     },
     "8c2b58e7-e1fc-495d-adda-5be4c18fb4e1": {
       "name": "Feral Public House",
       "source": "digitalpour",
-      "fetched_at": "2026-12-05T21:45:05.254Z",
+      "fetched_at": "2026-12-06T09:14:04.536Z",
       "beer_count": 0,
       "sours": []
     },
     "ccae7ca3-7457-44cf-8138-f6f5d8959b8c": {
       "name": "Victor 23 Craft Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:25:36.191Z",
+      "fetched_at": "2026-12-06T09:05:32.264Z",
       "beer_count": 13,
       "sours": []
     },
     "b5295ee6-9e4c-406b-a84e-6aaf544ad1c8": {
       "name": "Heathen Brewing",
       "source": "digitalpour",
-      "fetched_at": "2026-12-05T21:23:32.967Z",
+      "fetched_at": "2026-12-06T09:05:14.768Z",
       "beer_count": 0,
       "sours": []
     },
     "a743ab27-0175-4ef3-b65f-1d5e67af200a": {
       "name": "Burke-Gilman Brewing",
       "source": "taplist",
-      "fetched_at": "2026-12-05T21:36:40.573Z",
+      "fetched_at": "2026-12-06T09:04:19.563Z",
       "beer_count": 0,
       "sours": []
     },
     "8a5a869c-247b-4c5a-bb78-c092abed8440": {
       "name": "Dirty Couch Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:38.480Z",
+      "fetched_at": "2026-12-06T09:15:40.864Z",
       "beer_count": 38,
       "sours": [
         {
@@ -1197,14 +1197,14 @@
     "ab360d6f-246e-455f-b706-de39ec5ac9ec": {
       "name": "Black Raven Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:41:25.579Z",
+      "fetched_at": "2026-12-06T08:58:26.541Z",
       "beer_count": 0,
       "sours": []
     },
     "86b5a710-4d68-4937-8350-3af75ca30e15": {
       "name": "Postdoc Brewing - Kenmore",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:36:17.233Z",
+      "fetched_at": "2026-12-06T09:17:50.203Z",
       "beer_count": 33,
       "sours": [
         {
@@ -1224,14 +1224,14 @@
     "c8149934-3bc5-4c76-9f21-8b3cbbf31c40": {
       "name": "Black Raven Brewing Co Woodinville",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:39:42.080Z",
+      "fetched_at": "2026-12-06T09:03:20.373Z",
       "beer_count": 0,
       "sours": []
     },
     "6e193741-61b7-4cc8-9731-45770307547a": {
       "name": "Valholl Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:20:11.651Z",
+      "fetched_at": "2026-12-06T09:19:30.418Z",
       "beer_count": 21,
       "sours": []
     },
@@ -1245,7 +1245,7 @@
     "ab04508d-14bc-41cb-bf1d-b09d86838fb3": {
       "name": "Wet Coast Brewing Co.",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:35:53.199Z",
+      "fetched_at": "2026-12-06T08:59:15.044Z",
       "beer_count": 12,
       "sours": []
     },
@@ -1259,7 +1259,7 @@
     "457de2b4-b8fd-4821-8f97-38dd0e27bc37": {
       "name": "Hidden Springs Ale Works",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:25:52.910Z",
+      "fetched_at": "2026-12-06T08:56:45.225Z",
       "beer_count": 19,
       "sours": [
         {
@@ -1299,28 +1299,28 @@
     "e031e745-1aab-47a5-8f44-728abdf4bc76": {
       "name": "Cueni Brewing Co.",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:37:01.166Z",
+      "fetched_at": "2026-12-06T09:10:24.326Z",
       "beer_count": 84,
       "sours": []
     },
     "3f8790cd-03b9-4172-99c9-f88940c731a0": {
       "name": "Swamp Head Brewery",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:30:54.172Z",
+      "fetched_at": "2026-12-06T09:10:54.092Z",
       "beer_count": 0,
       "sours": []
     },
     "34011fb5-ccda-4f99-b21a-62953b9b6128": {
       "name": "Sailfish Brewing Company, llc",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:40:12.192Z",
+      "fetched_at": "2026-12-06T09:14:30.587Z",
       "beer_count": 0,
       "sours": []
     },
     "98c74480-648c-4e48-9740-bfef75a0310e": {
       "name": "Charles Towne Fermentory",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:21:28.418Z",
+      "fetched_at": "2026-12-06T09:08:07.481Z",
       "beer_count": 45,
       "sours": [
         {
@@ -1340,15 +1340,15 @@
     "24e29ba9-71d6-4125-9921-96512e6944d5": {
       "name": "Indigo Reef Brewing Company",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:20:21.996Z",
+      "fetched_at": "2026-12-06T09:17:28.827Z",
       "beer_count": 69,
       "sours": []
     },
     "5654c809-0b29-49f0-855f-7ea45be8d8c0": {
       "name": "First Magnitude Brewing Company",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:19:50.547Z",
-      "beer_count": 59,
+      "fetched_at": "2026-12-06T09:01:44.432Z",
+      "beer_count": 57,
       "sours": [
         {
           "name": "FM Brightside Hard Apple Cider",
@@ -1375,8 +1375,8 @@
     "38973645-52f6-4b59-9f8b-8b88730e3ff9": {
       "name": "Captain Lawrence Brewing Co",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:46:16.764Z",
-      "beer_count": 38,
+      "fetched_at": "2026-12-06T08:57:37.441Z",
+      "beer_count": 39,
       "sours": [
         {
           "name": "Can: Tropigose",
@@ -1387,7 +1387,7 @@
     "339caa7a-481f-4315-bba1-bca6b74d8b89": {
       "name": "Evil Genius Beer Co",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:45:02.865Z",
+      "fetched_at": "2026-12-06T08:57:51.256Z",
       "beer_count": 41,
       "sours": [
         {
@@ -1403,14 +1403,14 @@
     "b28c0edf-d271-4d60-997a-aa52aab7170f": {
       "name": "Dry City Brew Works",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:25:27.038Z",
+      "fetched_at": "2026-12-06T09:12:53.443Z",
       "beer_count": 0,
       "sours": []
     },
     "05549159-6724-478d-a976-4925533a40f2": {
       "name": "Art History Brewing",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:41:23.722Z",
+      "fetched_at": "2026-12-06T09:13:51.084Z",
       "beer_count": 11,
       "sours": []
     },
@@ -1424,56 +1424,56 @@
     "8a058b3f-9a57-469d-9f1f-c31c3ae064a5": {
       "name": "Woods Boss Brewing Company",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:44:24.894Z",
+      "fetched_at": "2026-12-06T09:09:50.957Z",
       "beer_count": 0,
       "sours": []
     },
     "5b5235aa-79f1-41e4-97a1-8f9fdfee1657": {
       "name": "Black Shirt Brewing Co",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:39:49.708Z",
+      "fetched_at": "2026-12-06T09:13:44.270Z",
       "beer_count": 77,
       "sours": []
     },
     "5c8f16b0-45fb-42ce-bb6b-ffcc4582eb42": {
       "name": "Joyride Brewing Co",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:45:49.532Z",
+      "fetched_at": "2026-12-06T08:56:37.080Z",
       "beer_count": 37,
       "sours": []
     },
     "31c082a9-357c-47d6-b65c-56e28b9423a0": {
       "name": "WestFax Brewing Co.",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:38:53.509Z",
+      "fetched_at": "2026-12-06T09:11:34.854Z",
       "beer_count": 30,
       "sours": []
     },
     "20b38dd1-4c83-4b4f-83c5-299fd1258ffe": {
       "name": "Downhill Brewing - Greenwood Village",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:43:44.049Z",
+      "fetched_at": "2026-12-06T09:19:28.041Z",
       "beer_count": 1,
       "sours": []
     },
     "b257714f-ad0b-4898-a9bc-3c6e29dc70a1": {
       "name": "Odd13 Brewing Inc",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:43:07.731Z",
+      "fetched_at": "2026-12-06T08:57:44.256Z",
       "beer_count": 1,
       "sours": []
     },
     "817d2caa-c087-4b68-abea-6b7b797d17f8": {
       "name": "Downhill Brewing",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:34:17.940Z",
+      "fetched_at": "2026-12-06T09:13:35.971Z",
       "beer_count": 1,
       "sours": []
     },
     "d07100f1-ab4b-413e-bc07-045ee4d61fe6": {
       "name": "Avant Garde Aleworks",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:38:45.596Z",
+      "fetched_at": "2026-12-06T08:56:29.763Z",
       "beer_count": 49,
       "sours": [
         {
@@ -1485,35 +1485,35 @@
     "cc7d935c-c318-4a60-9da6-e683a3ce7fb9": {
       "name": "Bluebonnet Beer Co",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:31:33.410Z",
+      "fetched_at": "2026-12-06T09:13:28.368Z",
       "beer_count": 18,
       "sours": []
     },
     "579678d2-7826-419b-9fe0-b3d8cfdcf574": {
       "name": "Roadmap Brewing Co",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:30:19.756Z",
+      "fetched_at": "2026-12-06T09:22:06.751Z",
       "beer_count": 0,
       "sours": []
     },
     "a4e94650-bbd6-45f5-ba67-b59f9ac661d8": {
       "name": "Rebel Toad Brewing Co",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:27:08.900Z",
+      "fetched_at": "2026-12-06T09:09:23.851Z",
       "beer_count": 0,
       "sours": []
     },
     "84b769ca-926a-4fc5-a1dc-f7cdce4eea06": {
       "name": "COOP Ale Works",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:29:40.857Z",
+      "fetched_at": "2026-12-06T08:58:45.264Z",
       "beer_count": 0,
       "sours": []
     },
     "84278f35-1caf-4c58-8446-4f6af8a17661": {
       "name": "Stonecloud Brewing Co.",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:45:25.978Z",
+      "fetched_at": "2026-12-06T09:14:11.300Z",
       "beer_count": 21,
       "sours": [
         {
@@ -1525,14 +1525,14 @@
     "0338af09-60df-4e16-9fd6-89d3033c9cc2": {
       "name": "Deft Brewing",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:42:38.918Z",
+      "fetched_at": "2026-12-06T09:12:31.635Z",
       "beer_count": 16,
       "sours": []
     },
     "901800b6-36f4-4f84-850b-d8c72c7b60f1": {
       "name": "Geartooth AleWerks",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:23:20.616Z",
+      "fetched_at": "2026-12-06T08:57:30.222Z",
       "beer_count": 23,
       "sours": [
         {
@@ -1544,7 +1544,7 @@
     "3486d742-3bd5-449a-b66e-d3a881c3c103": {
       "name": "Wayfinder Beer",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:38:10.312Z",
+      "fetched_at": "2026-12-06T09:07:34.594Z",
       "beer_count": 0,
       "sours": []
     },
@@ -1558,7 +1558,7 @@
     "78ab1ee9-b1b7-437a-8175-4cd608de8451": {
       "name": "Eluvium Brewing Co.",
       "source": "beermenus",
-      "fetched_at": "2026-12-05T21:32:17.334Z",
+      "fetched_at": "2026-12-06T09:02:34.736Z",
       "beer_count": 18,
       "sours": [
         {
@@ -1582,7 +1582,7 @@
     "2f8dee5a-fc6e-49f3-84de-20ca5580acd4": {
       "name": "Birdsong Brewing Co.",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:46:18.680Z",
+      "fetched_at": "2026-12-06T09:06:44.544Z",
       "beer_count": 22,
       "sours": [
         {
@@ -1598,7 +1598,7 @@
     "528481d4-f3c8-479a-aad9-fce4b9cfe36a": {
       "name": "Heist Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:24:00.922Z",
+      "fetched_at": "2026-12-06T09:10:28.667Z",
       "beer_count": 40,
       "sours": [
         {
@@ -1614,14 +1614,14 @@
     "52cf27d7-5cce-4438-b0fe-f4bc1fc79b29": {
       "name": "King Canary Brewing Company",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:32:51.406Z",
+      "fetched_at": "2026-12-06T09:07:59.564Z",
       "beer_count": 4,
       "sours": []
     },
     "9cb116be-fc14-4540-9c17-4507cb5595e4": {
       "name": "Creek Bottom Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:32:17.040Z",
+      "fetched_at": "2026-12-06T09:19:16.037Z",
       "beer_count": 115,
       "sours": [
         {
@@ -1653,7 +1653,7 @@
     "ce82c6cb-f7ab-416a-882f-2ef0b20fb779": {
       "name": "Seminar Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:31:09.119Z",
+      "fetched_at": "2026-12-06T09:06:46.053Z",
       "beer_count": 15,
       "sours": [
         {
@@ -1665,28 +1665,28 @@
     "1ce06580-ed70-4d32-bc01-5bd23e5aa388": {
       "name": "Foulmouthed Brewing",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:41:52.680Z",
+      "fetched_at": "2026-12-06T09:06:05.404Z",
       "beer_count": 0,
       "sours": []
     },
     "568fcb4a-f5cd-4554-84b1-8ce90052e21d": {
       "name": "Tuckerman Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:31:11.198Z",
+      "fetched_at": "2026-12-06T09:07:52.343Z",
       "beer_count": 28,
       "sours": []
     },
     "x-tree-house-charlton": {
       "name": "Tree House Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:56.003Z",
-      "beer_count": 71,
+      "fetched_at": "2026-12-06T09:21:17.462Z",
+      "beer_count": 68,
       "sours": []
     },
     "x-tree-house-tewksbury": {
       "name": "Tree House Brewing Company - Tewksbury",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:41:31.683Z",
+      "fetched_at": "2026-12-06T09:10:57.826Z",
       "beer_count": 74,
       "sours": [
         {
@@ -1698,7 +1698,7 @@
     "1931756b-8cf2-4dc4-9ee6-b406cdf5f5aa": {
       "name": "Oxbow Blending & Bottling",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:23:12.887Z",
+      "fetched_at": "2026-12-06T09:10:33.845Z",
       "beer_count": 51,
       "sours": [
         {
@@ -1774,26 +1774,21 @@
     "e37d3cfa-dc4a-46fe-ae52-e6b4d25f173a": {
       "name": "Oxbow Brewing Co",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:44:40.375Z",
+      "fetched_at": "2026-12-06T08:58:47.419Z",
       "beer_count": 3,
       "sours": []
     },
     "47e1f46b-e172-4f32-882b-c7bdf619fffb": {
       "name": "Long Live Beerworks",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:35:51.220Z",
-      "beer_count": 39,
-      "sours": [
-        {
-          "name": "Frozie Cup: Cruiseliner",
-          "style": "Sour - Fruited"
-        }
-      ]
+      "fetched_at": "2026-12-06T09:21:15.616Z",
+      "beer_count": 38,
+      "sours": []
     },
     "5937f6df-a6e0-48cf-9234-bfd66b3c4c8e": {
       "name": "Wicked Weed Funkatorium",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:42:40.986Z",
+      "fetched_at": "2026-12-06T08:57:15.672Z",
       "beer_count": 32,
       "sours": [
         {
@@ -1869,7 +1864,7 @@
     "2849f939-f34f-498f-beba-c243b678765b": {
       "name": "Wicked Weed Brewing",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:25:34.434Z",
+      "fetched_at": "2026-12-06T09:15:36.621Z",
       "beer_count": 24,
       "sours": [
         {
@@ -1889,7 +1884,7 @@
     "fb1c5883-f652-4375-b887-a424584d0d9d": {
       "name": "Amherst Brewing Co / Hangar Pub and Grill",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:35.268Z",
+      "fetched_at": "2026-12-06T09:19:17.472Z",
       "beer_count": 36,
       "sours": [
         {
@@ -1909,35 +1904,35 @@
     "22ef447a-0379-4be5-ab93-72d95e4a778a": {
       "name": "Blowing Rock Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:29:21.506Z",
+      "fetched_at": "2026-12-06T08:57:16.857Z",
       "beer_count": 15,
       "sours": []
     },
     "c9815e98-046a-4e4e-bbd2-80d265b62747": {
       "name": "Resident Culture Brewing Company LLC",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:21:59.180Z",
+      "fetched_at": "2026-12-06T09:02:34.545Z",
       "beer_count": 0,
       "sours": []
     },
     "dcc25aca-8440-4542-a8b4-120d13f83527": {
       "name": "Lawless Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:09.167Z",
+      "fetched_at": "2026-12-06T09:03:05.513Z",
       "beer_count": 6,
       "sours": []
     },
     "x-fireforge-greenville": {
       "name": "Fireforge",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:44:03.889Z",
+      "fetched_at": "2026-12-06T09:05:31.079Z",
       "beer_count": 0,
       "sours": []
     },
     "995b3da6-99ed-4cf4-9562-05286f4430f8": {
       "name": "Wicked Weed Funk House",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:23:30.084Z",
+      "fetched_at": "2026-12-06T09:06:25.023Z",
       "beer_count": 54,
       "sours": [
         {
@@ -2021,7 +2016,7 @@
     "c3aa08ce-050b-440d-a8c1-0b45cbceedd5": {
       "name": "Calfkiller Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:36:22.409Z",
+      "fetched_at": "2026-12-06T09:15:42.457Z",
       "beer_count": 119,
       "sours": [
         {
@@ -2113,7 +2108,7 @@
     "2a85f041-c3d9-4062-831a-9bf2eb9a9127": {
       "name": "North Park Beer Co.",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:40:26.568Z",
+      "fetched_at": "2026-12-06T09:21:08.867Z",
       "beer_count": 20,
       "sours": [
         {
@@ -2125,14 +2120,14 @@
     "82cb77d5-b49e-43c4-b604-2ba532006d06": {
       "name": "Waterfront Brewery LLC",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:20:58.657Z",
+      "fetched_at": "2026-12-06T09:10:59.115Z",
       "beer_count": 12,
       "sours": []
     },
     "5979ba35-787d-4c50-9e32-bdf544d34087": {
       "name": "Equilibrium Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:24:02.597Z",
+      "fetched_at": "2026-12-06T08:56:38.540Z",
       "beer_count": 51,
       "sours": [
         {
@@ -2152,21 +2147,21 @@
     "e73ab2c9-9e8e-40f7-ac90-d3de503f2052": {
       "name": "Fairfield Craft Ales",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:25:03.674Z",
+      "fetched_at": "2026-12-06T09:06:19.307Z",
       "beer_count": 0,
       "sours": []
     },
     "4c461172-154f-4375-ba95-0c7356311e24": {
       "name": "Half Full Brewery",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:43:34.131Z",
+      "fetched_at": "2026-12-06T09:00:57.710Z",
       "beer_count": 0,
       "sours": []
     },
     "34add3a8-8902-41eb-9105-7e4d107284a4": {
       "name": "Ivanhoe Park Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:39:51.296Z",
+      "fetched_at": "2026-12-06T09:08:43.588Z",
       "beer_count": 17,
       "sours": [
         {
@@ -2186,22 +2181,22 @@
     "462e4ff7-0374-443f-b44f-fd09b77a9523": {
       "name": "Kings County Brewers Collective",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:39:40.069Z",
+      "fetched_at": "2026-12-06T09:15:21.542Z",
       "beer_count": 0,
       "sours": []
     },
     "d4e376b6-3aad-46ae-ae8d-471791ae03f8": {
       "name": "Angry Chair Brewing, LLC.",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:29:06.931Z",
+      "fetched_at": "2026-12-06T09:01:37.251Z",
       "beer_count": 0,
       "sours": []
     },
     "bbf8905d-9def-4a8f-b24b-91d3e6cdccd9": {
       "name": "Neshaminy Creek Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:29:45.262Z",
-      "beer_count": 26,
+      "fetched_at": "2026-12-06T09:02:13.439Z",
+      "beer_count": 24,
       "sours": [
         {
           "name": "It's A Dillemma",
@@ -2216,7 +2211,7 @@
     "28c6f58f-5b53-4116-a839-e10d68651aed": {
       "name": "Tideland Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:22:00.634Z",
+      "fetched_at": "2026-12-06T09:05:33.482Z",
       "beer_count": 23,
       "sours": [
         {
@@ -2232,8 +2227,8 @@
     "6e65e1de-6602-4580-a801-140ca2430354": {
       "name": "Engine 15 Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:43:47.935Z",
-      "beer_count": 41,
+      "fetched_at": "2026-12-06T09:20:41.181Z",
+      "beer_count": 40,
       "sours": [
         {
           "name": "20.\n                                                                Five Golden Rings (2026)",
@@ -2256,7 +2251,7 @@
     "77fc61b5-b1e7-4ee3-a28c-823a3de62365": {
       "name": "Dirty Oar Beer Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:36:20.367Z",
+      "fetched_at": "2026-12-06T08:57:18.023Z",
       "beer_count": 24,
       "sours": [
         {
@@ -2268,21 +2263,21 @@
     "4ace443f-a4fb-47ec-89f5-5d75138420f7": {
       "name": "Gilman Brewing Company",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:35:32.049Z",
+      "fetched_at": "2026-12-06T09:05:14.743Z",
       "beer_count": 0,
       "sours": []
     },
     "25abf0bf-0e86-4d42-85fd-d238cec244a6": {
       "name": "Sonoma Springs Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:35:54.892Z",
+      "fetched_at": "2026-12-06T09:09:29.152Z",
       "beer_count": 13,
       "sours": []
     },
     "4a2c515d-7384-4406-8751-31133687eac1": {
       "name": "Ex Novo Brewing Co",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:37:08.139Z",
+      "fetched_at": "2026-12-06T09:06:43.376Z",
       "beer_count": 25,
       "sours": [
         {
@@ -2294,7 +2289,7 @@
     "2b4c2853-9c07-49c6-a9bc-4953a248a6e3": {
       "name": "Common Bond Brewers",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:41:29.450Z",
+      "fetched_at": "2026-12-06T09:21:14.032Z",
       "beer_count": 15,
       "sours": [
         {
@@ -2322,28 +2317,28 @@
     "b93ef9fe-5adc-4dae-a5e8-49c94cd7cfd0": {
       "name": "Cloudburst Brewing",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:24:07.360Z",
+      "fetched_at": "2026-12-06T09:00:16.308Z",
       "beer_count": 12,
       "sours": []
     },
     "bbc48ed5-74ab-4114-aa44-8212468b3074": {
       "name": "South Bend Brew Werks",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:46:20.180Z",
+      "fetched_at": "2026-12-06T09:19:20.460Z",
       "beer_count": 12,
       "sours": []
     },
     "146c521f-d3c9-4a86-82a8-7bbf951aedea": {
       "name": "Fair Isle Brewing",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:42:25.690Z",
+      "fetched_at": "2026-12-06T09:06:36.522Z",
       "beer_count": 24,
       "sours": []
     },
     "5b49ceea-89f9-4f40-967a-d1379daf8f80": {
       "name": "Hopvine Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:22:02.060Z",
+      "fetched_at": "2026-12-06T09:08:00.758Z",
       "beer_count": 17,
       "sours": [
         {
@@ -2359,7 +2354,7 @@
     "f2d6ec98-b9b1-448c-948a-93bd0e8a3528": {
       "name": "MobCraft Beer",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:20:59.996Z",
+      "fetched_at": "2026-12-06T09:10:25.713Z",
       "beer_count": 42,
       "sours": [
         {
@@ -2395,21 +2390,21 @@
     "5382a775-e629-49a1-8774-712525404364": {
       "name": "Cloudburst Brewing on Shilshole",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:20:42.115Z",
+      "fetched_at": "2026-12-06T09:21:12.725Z",
       "beer_count": 12,
       "sours": []
     },
     "5ea34660-4d18-4e33-9d78-aecdd3a4ba10": {
       "name": "Holy Mountain Brewing Co",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:25:32.812Z",
-      "beer_count": 12,
+      "fetched_at": "2026-12-06T09:02:17.677Z",
+      "beer_count": 13,
       "sours": []
     },
     "bacebf35-8146-4ec3-abe8-545c53d935a7": {
       "name": "Old Irving Brewing Co.",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:46:08.851Z",
+      "fetched_at": "2026-12-06T09:19:31.528Z",
       "beer_count": 16,
       "sours": [
         {
@@ -2425,7 +2420,7 @@
     "0e74966f-2dd7-422f-92b1-e04e71ea842d": {
       "name": "Hopewell Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:36:37.226Z",
+      "fetched_at": "2026-12-06T09:12:32.744Z",
       "beer_count": 34,
       "sours": [
         {
@@ -2469,7 +2464,7 @@
     "118dd02b-488c-48a7-bfd0-7b49ee168f96": {
       "name": "Arrowhead Ales Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:39:52.672Z",
+      "fetched_at": "2026-12-06T09:05:42.234Z",
       "beer_count": 12,
       "sours": [
         {
@@ -2481,21 +2476,21 @@
     "13b0242e-a231-4cb7-af2c-e1707cd96961": {
       "name": "HighSide Brewery",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:25:42.420Z",
+      "fetched_at": "2026-12-06T09:14:41.986Z",
       "beer_count": 0,
       "sours": []
     },
     "d41989d3-e3a4-47c0-a0eb-cdcfe61a1066": {
       "name": "Cerebral Brewing",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:34:10.372Z",
+      "fetched_at": "2026-12-06T09:20:26.843Z",
       "beer_count": 0,
       "sours": []
     },
     "76934d0b-fc8e-4050-8138-2da6a3059081": {
       "name": "On Rotation Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:36:38.923Z",
+      "fetched_at": "2026-12-06T09:06:47.684Z",
       "beer_count": 61,
       "sours": [
         {
@@ -2519,7 +2514,7 @@
     "3929eda4-926c-46cd-ab20-cb5c9e6f7caf": {
       "name": "Angry Scotsman Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:43:00.233Z",
+      "fetched_at": "2026-12-06T08:57:13.957Z",
       "beer_count": 20,
       "sours": [
         {
@@ -2535,21 +2530,21 @@
     "703a9282-97f8-4305-8d39-b06b9814d34c": {
       "name": "Parish Brewing Company",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:37:27.114Z",
+      "fetched_at": "2026-12-06T09:05:39.011Z",
       "beer_count": 0,
       "sours": []
     },
     "1f876d25-9192-45b7-a71f-3c184d4608e0": {
       "name": "Schilling Beer Co",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:26:47.887Z",
+      "fetched_at": "2026-12-06T09:04:14.908Z",
       "beer_count": 0,
       "sours": []
     },
     "49af830b-8e3c-456a-8557-504c1ccea48b": {
       "name": "Hop And Sting Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:45:42.143Z",
+      "fetched_at": "2026-12-06T09:15:35.312Z",
       "beer_count": 16,
       "sours": [
         {
@@ -2561,35 +2556,35 @@
     "13c71c4c-2ff7-4833-abaf-745311b9cd51": {
       "name": "Prairie Artisan Ales",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:45:53.735Z",
+      "fetched_at": "2026-12-06T08:59:57.052Z",
       "beer_count": 0,
       "sours": []
     },
     "52639e4f-8a95-4c65-b241-a3cc1b3afb3c": {
       "name": "Rising Tide Brewing Co",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:22:31.019Z",
+      "fetched_at": "2026-12-06T09:02:12.168Z",
       "beer_count": 0,
       "sours": []
     },
     "9ca594a0-97b0-4bd5-a4fe-5b8ee789289f": {
       "name": "Bissell Brothers Brewing",
       "source": "craftpeak",
-      "fetched_at": "2026-12-05T21:28:26.821Z",
+      "fetched_at": "2026-12-06T09:18:46.669Z",
       "beer_count": 0,
       "sours": []
     },
     "57da9428-05ab-44e9-8f30-253292f1b1ea": {
       "name": "Spindletap Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:44:41.854Z",
+      "fetched_at": "2026-12-06T09:10:32.432Z",
       "beer_count": 4,
       "sours": []
     },
     "051c41cf-a0a9-4f3a-bf12-84f3b68960be": {
       "name": "Gate City Brewing Company",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:46:28.079Z",
+      "fetched_at": "2026-12-06T09:06:32.253Z",
       "beer_count": 63,
       "sours": [
         {
@@ -2609,15 +2604,15 @@
     "51618504-46a9-4a44-9d67-80ce0873d1c2": {
       "name": "Southern Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:36:10.780Z",
+      "fetched_at": "2026-12-06T09:17:42.917Z",
       "beer_count": 0,
       "sours": []
     },
     "770c8d54-dcf1-456b-a864-84a4cf0071e1": {
       "name": "Stone Brewing World Bistro & Gardens- Liberty Station",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:23:11.056Z",
-      "beer_count": 47,
+      "fetched_at": "2026-12-06T09:13:37.452Z",
+      "beer_count": 48,
       "sours": [
         {
           "name": "Stone Code FlavoRED",
@@ -2632,21 +2627,16 @@
     "92cb06ac-91b1-4376-8e24-5ba606c08af3": {
       "name": "Living the Dream Sterling Taproom",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:24:31.198Z",
+      "fetched_at": "2026-12-06T09:08:40.437Z",
       "beer_count": 0,
       "sours": []
     },
     "5f6a874b-33de-4387-928e-b095e03a58f8": {
       "name": "Wachusett Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:42:27.213Z",
-      "beer_count": 14,
-      "sours": [
-        {
-          "name": "4.\n                                                                Rickey Sour",
-          "style": "Sour - Fruited"
-        }
-      ]
+      "fetched_at": "2026-12-06T09:03:03.957Z",
+      "beer_count": 11,
+      "sours": []
     },
     "332c432f-b52b-4d3d-a5c9-8b3d4a31976f": {
       "name": "Barley POP! Brewing",
@@ -2658,7 +2648,7 @@
     "620e6a25-dd43-4c59-9598-226c62829135": {
       "name": "Deschutes Brewery & Public House",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:42:58.350Z",
+      "fetched_at": "2026-12-06T09:09:03.074Z",
       "beer_count": 34,
       "sours": [
         {
@@ -2674,21 +2664,21 @@
     "88c88a7e-8760-4d5f-9884-778aeba32e76": {
       "name": "Littleton Brewing Company",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:37:33.442Z",
+      "fetched_at": "2026-12-06T09:05:44.651Z",
       "beer_count": 21,
       "sours": []
     },
     "ff5c7ee4-b66a-4e37-920e-191eeb187eb0": {
       "name": "Wild Parrot Brewing Company",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:40:47.415Z",
+      "fetched_at": "2026-12-06T09:17:20.233Z",
       "beer_count": 0,
       "sours": []
     },
     "d30adc33-3715-41b2-950c-63c2e906629f": {
       "name": "Mexitaly Brick Oven Brewhouse",
       "source": "beermenus",
-      "fetched_at": "2026-12-05T21:37:49.362Z",
+      "fetched_at": "2026-12-06T09:13:28.623Z",
       "beer_count": 14,
       "sours": [
         {
@@ -2700,7 +2690,7 @@
     "50ee41cf-11e5-46df-959e-0bd25adfc780": {
       "name": "Helmsman Alehouse - Newport Beach Brewing Co",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:35:56.255Z",
+      "fetched_at": "2026-12-06T08:56:23.067Z",
       "beer_count": 11,
       "sours": [
         {
@@ -2712,21 +2702,21 @@
     "c0e603fa-36fa-48e5-80fa-1008ba0af69e": {
       "name": "Lucky Pigeon Brewing",
       "source": "arryved",
-      "fetched_at": "2026-12-05T21:32:40.494Z",
+      "fetched_at": "2026-12-06T09:16:31.804Z",
       "beer_count": 0,
       "sours": []
     },
     "bd90a960-3620-4563-98d1-4b77f5c69a62": {
       "name": "Odd Breed Wild Ales",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:19:29.940Z",
+      "fetched_at": "2026-12-06T08:59:40.241Z",
       "beer_count": 0,
       "sours": []
     },
     "04fdb76b-b189-4234-a26e-caa9a43d55f0": {
       "name": "Big Truck Farm Brewery",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:34:36.395Z",
+      "fetched_at": "2026-12-06T09:21:20.149Z",
       "beer_count": 30,
       "sours": [
         {
@@ -2738,7 +2728,7 @@
     "386b5687-0049-4a9d-a36a-bc8e9c37469e": {
       "name": "Uncommon Path Brewing",
       "source": "untappd",
-      "fetched_at": "2026-12-05T21:25:54.828Z",
+      "fetched_at": "2026-12-06T09:07:35.879Z",
       "beer_count": 18,
       "sours": [
         {
